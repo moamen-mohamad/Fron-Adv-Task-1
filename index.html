@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Library App</title>
+</head>
+
+<body>
+    <div class="container">
+        <form action="" id="search-box" class="search-box">
+            <input type="text" id="search-input" placeholder="Search by title or author">
+            <button type="submit">Search</button>
+        </form>
+    </div>
+    <div class="container">
+        <select id="filter-category">
+        </select>
+    </div>
+    <div class="container">
+        <form action="" id="add-book">
+            <input type="text" id="title" placeholder="Title" required>
+            <input type="text" id="author" placeholder="Author" required>
+            <input type="text" id="category" placeholder="Category" required>
+            <select id="isAvailable">
+                <option value="true">Available</option>
+                <option value="false">Not Available</option>
+            </select>
+            <button type="submit">Add Book</button>
+        </form>
+    </div>
+    <div class="container">
+        <div class="books-container"></div>
+    </div>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
